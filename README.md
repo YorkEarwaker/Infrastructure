@@ -1,6 +1,6 @@
 # Infranstructure
 
-stub.
+The technology upon which applications reply to run, 
 
 ## Notes
 
@@ -9,11 +9,13 @@ Objectives
 
 ## Status
 TODO
-* <todo: consider, k8s kubernetes inclusive k3s K0s for AGW project>
+* <todo: consider, high level categorization, physical phs/, virtualization vrt/, runtime rnt/, storage str/, orchestration orc/, observability obs/, platform plt/, provisioning prv/, ... >
+* <todo: consider, higher level orchestration orc/ directory into which to place k8s/ directory>
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, k8s kubernetes inclusive k3s K0s for AGW project, wip>
 
 ## References
 
-* Infrastructure, [](), computing
+* Infrastructure, IT, [WP](https://en.wikipedia.org/wiki/IT_infrastructure), computing, information technology, 
