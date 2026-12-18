@@ -1,6 +1,6 @@
 # Infranstructure
 
-The technology upon which applications reply to run, 
+The foundation technology upon which applications rely to run, 
 
 ## Notes
 
