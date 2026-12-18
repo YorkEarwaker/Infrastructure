@@ -1,4 +1,4 @@
-# Infranstructure
+# Infrastructure
 
 The foundation technology upon which applications rely to run, 
 
